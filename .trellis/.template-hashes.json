@@ -140,7 +140,6 @@
     ".claude/hooks/inject-subagent-context.py": "7c2c5640445ea0d98ce6a13126ea105ec4b02ca661ef4a7711240b595efefbbf",
     ".claude/hooks/inject-workflow-state.py": "89cef2b197dd61a731b946114207d2601b240058941ccf28622ee211d9c62eb3",
     ".claude/hooks/session-start.py": "176db5b725d4890b201559bba5dce0fb75b5ab6b290c420b691d05f3dc203d3a",
-    ".claude/hooks/statusline.py": "edbd8d1443ac8e7bb4f8cce61cb21812a8b0e17c59e1bc5c0e3ad03ea1f69adb",
     ".trellis/.runtime/sessions/codex_01a00e5b-1b9c-7283-9936-53fe9f34f009.json": "02d7cfe05d5047fe4231288442540d587052daae9dbb57d651ed77bf12f36cf4",
     ".trellis/.runtime/update-check-codex_01a00e5b-1b9c-7283-9936-53fe9f34f009.marker": "77c2ca150b61c7330da139378ffd3940d093f1bd74a1294689345d27e15b5124",
     ".trellis/.runtime/update-check-codex_01a0134d-4801-7222-8574-cd4388e6aa81.marker": "77c2ca150b61c7330da139378ffd3940d093f1bd74a1294689345d27e15b5124",
